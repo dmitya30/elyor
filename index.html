@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭЛИОР — Персональный символ силы</title>
+    <meta name="description" content="Усиль то, что уже работает. Персональный символ для тех, кто идёт к большему. Создайте свой уникальный Элиор за 3 минуты.">
+    <meta name="keywords" content="элиор, персональный символ, символ силы, саморазвитие, нумерология">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="ЭЛИОР — Персональный символ силы">
+    <meta property="og:description" content="Усиль то, что уже работает. Персональный символ для тех, кто идёт к большему.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elyor.site">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --ruby: #9B111E;
+            --ruby-light: #C41E3A;
+            --ruby-dark: #6B0F15;
+            --gold: #CD7F32;
+            --gold-light: #DAA520;
+            --bronze: #B8860B;
+            --bg-dark: #0A0A0C;
+            --bg-card: #12121A;
+            --bg-elevated: #1A1A24;
+            --text-primary: #FFFFFF;
+            --text-secondary: #A0A0B0;
+            --text-muted: #666680;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Manrope', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(155, 17, 30, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(205, 127, 50, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            background: linear-gradient(to bottom, rgba(10,10,12,0.95) 0%, rgba(10,10,12,0) 100%);
+            transition: all 0.3s ease;
+        }
+        
+        header.scrolled {
+            background: rgba(10,10,12,0.98);
+            backdrop-filter: blur(20px);
+            padding: 12px 0;
+        }
+        
+        .header-inner { display: flex; justify-content: space-between; align-items: center; }
+        
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-icon { width: 44px; height: 44px; object-fit: contain; }
+        .logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-primary);
+            letter-spacing: 0.1em;
+        }
+        
+        .header-cta { display: flex; gap: 12px; }
+        
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center; justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            font-family: 'Manrope', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--ruby) 0%, var(--ruby-dark) 100%);
+            color: white;
+            box-shadow: 0 4px 24px rgba(155, 17, 30, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(155, 17, 30, 0.5);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+        }
+        
+        .btn-secondary:hover { background: rgba(205, 127, 50, 0.1); }
+        .btn-large { padding: 18px 40px; font-size: 17px; }
+        
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center; justify-content: center;
+            text-align: center;
+            padding: 120px 24px 80px;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(155, 17, 30, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .hero-content { position: relative; z-index: 1; max-width: 800px; }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: rgba(205, 127, 50, 0.1);
+            border: 1px solid rgba(205, 127, 50, 0.3);
+            border-radius: 100px;
+            font-size: 13px;
+            color: var(--gold);
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero h1 {
+            font-size: clamp(40px, 8vw, 72px);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+        
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--ruby-light) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(18px, 3vw, 22px);
+            color: var(--text-secondary);
+            margin-bottom: 48px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+        
+        /* SECTIONS */
+        section { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 64px; }
+        
+        .section-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+        
+        .section-title { font-size: clamp(32px, 5vw, 48px); margin-bottom: 20px; }
+        .section-subtitle { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto; }
+        
+        /* WHAT IS */
+        .what-is { background: linear-gradient(180deg, transparent 0%, var(--bg-card) 50%, transparent 100%); }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+        
+        .feature-card {
+            padding: 40px 32px;
+            background: var(--bg-elevated);
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.4s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(155, 17, 30, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .feature-icon {
+            width: 56px; height: 56px;
+            display: flex;
+            align-items: center; justify-content: center;
+            background: linear-gradient(135deg, rgba(155, 17, 30, 0.2) 0%, rgba(205, 127, 50, 0.1) 100%);
+            border-radius: 12px;
+            margin-bottom: 24px;
+            font-size: 24px;
+        }
+        
+        .feature-card h3 { font-size: 22px; margin-bottom: 12px; }
+        .feature-card p { color: var(--text-secondary); font-size: 15px; }
+        
+        /* HOW IT WORKS */
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+        .step { text-align: center; }
+        
+        .step-number {
+            width: 64px; height: 64px;
+            display: flex;
+            align-items: center; justify-content: center;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, var(--ruby) 0%, var(--ruby-dark) 100%);
+            border-radius: 50%;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            font-weight: 700;
+            box-shadow: 0 8px 32px rgba(155, 17, 30, 0.4);
+        }
+        
+        .step h3 { font-size: 24px; margin-bottom: 12px; }
+        .step p { color: var(--text-secondary); font-size: 15px; max-width: 280px; margin: 0 auto; }
+        
+        /* PACKAGES */
+        .packages { background: var(--bg-card); }
+        .packages-intro { text-align: center; margin-bottom: 48px; }
+        .packages-intro p { color: var(--text-secondary); font-size: 16px; font-style: italic; }
+        .packages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        
+        .package-card {
+            padding: 40px 32px;
+            background: var(--bg-dark);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.05);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        
+        .package-card.featured {
+            border-color: var(--ruby);
+            box-shadow: 0 0 60px rgba(155, 17, 30, 0.2);
+        }
+        
+        .package-card.featured::before {
+            content: 'Популярный';
+            position: absolute;
+            top: 20px; right: -35px;
+            padding: 6px 40px;
+            background: var(--ruby);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transform: rotate(45deg);
+        }
+        
+        .package-card:hover { transform: translateY(-4px); }
+        
+        .package-name {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+        
+        .package-title { font-size: 32px; margin-bottom: 16px; }
+        
+        .package-desc {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .package-features { list-style: none; margin-bottom: 32px; }
+        
+        .package-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        
+        .package-features li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+        .package-card .btn { width: 100%; }
+        
+        /* GALLERY */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        
+        .gallery-item {
+            aspect-ratio: 1;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+        
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+        
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 60px rgba(155, 17, 30, 0.3);
+        }
+        
+        .gallery-item:hover img { transform: scale(1.1); }
+        
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10,10,12,0.8) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover::after { opacity: 1; }
+        
+        /* FOR WHO */
+        .for-who-content { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+        .for-who-list { list-style: none; }
+        
+        .for-who-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .for-who-list li:last-child { border-bottom: none; }
+        
+        .for-who-icon {
+            width: 48px; height: 48px;
+            display: flex;
+            align-items: center; justify-content: center;
+            background: linear-gradient(135deg, rgba(155, 17, 30, 0.2) 0%, rgba(205, 127, 50, 0.1) 100%);
+            border-radius: 12px;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+        
+        .for-who-text h4 { font-size: 18px; margin-bottom: 4px; }
+        .for-who-text p { color: var(--text-secondary); font-size: 14px; }
+        .for-who-visual img { width: 100%; border-radius: 20px; }
+        
+        /* TESTIMONIALS */
+        .testimonials { background: linear-gradient(180deg, transparent 0%, var(--bg-card) 50%, transparent 100%); }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+        
+        .testimonial-card {
+            padding: 32px;
+            background: var(--bg-elevated);
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .testimonial-quote {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+        
+        .testimonial-author { display: flex; align-items: center; gap: 16px; }
+        
+        .testimonial-avatar {
+            width: 48px; height: 48px;
+            background: linear-gradient(135deg, var(--ruby) 0%, var(--gold) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center; justify-content: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        
+        .testimonial-info h4 { font-size: 16px; font-family: 'Manrope', sans-serif; font-weight: 600; }
+        .testimonial-info p { font-size: 13px; color: var(--text-muted); }
+        
+        /* FAQ */
+        .faq-list { max-width: 800px; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid rgba(255,255,255,0.05); }
+        
+        .faq-question {
+            width: 100%;
+            padding: 24px 0;
+            background: none;
+            border: none;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .faq-question::after { content: '+'; font-size: 24px; color: var(--gold); transition: transform 0.3s ease; }
+        .faq-item.active .faq-question::after { transform: rotate(45deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .faq-item.active .faq-answer { max-height: 300px; }
+        .faq-answer p { padding-bottom: 24px; color: var(--text-secondary); font-size: 15px; line-height: 1.7; }
+        
+        /* FINAL CTA */
+        .final-cta { text-align: center; padding: 120px 24px; position: relative; }
+        
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px; height: 400px;
+            background: radial-gradient(ellipse, rgba(155, 17, 30, 0.2) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .final-cta-content { position: relative; z-index: 1; }
+        .final-cta h2 { font-size: clamp(32px, 5vw, 52px); margin-bottom: 20px; }
+        .final-cta p { font-size: 18px; color: var(--text-secondary); margin-bottom: 40px; }
+        .final-cta .hero-buttons { animation: none; }
+        
+        /* FOOTER */
+        footer { padding: 48px 24px; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; }
+        .footer-links { display: flex; justify-content: center; gap: 32px; margin-bottom: 24px; flex-wrap: wrap; }
+        .footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 14px; transition: color 0.3s ease; }
+        .footer-links a:hover { color: var(--gold); }
+        .footer-copy { color: var(--text-muted); font-size: 13px; }
+        
+        /* ANIMATIONS */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-on-scroll { opacity: 0; transform: translateY(40px); transition: all 0.8s ease; }
+        .animate-on-scroll.visible { opacity: 1; transform: translateY(0); }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .header-cta { display: none; }
+            section { padding: 60px 0; }
+            .hero { padding: 100px 24px 60px; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .packages-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .for-who-content { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="img/logo.png" alt="ЭЛИОР" class="logo-icon">
+                <span class="logo-text">ЭЛИОР</span>
+            </a>
+            <div class="header-cta">
+                <a href="https://t.me/yourElyor_bot" class="btn btn-primary">Создать символ</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge"><span>✦</span><span>Персональный символ силы</span></div>
+            <h1>Усиль то, что <span>уже работает</span></h1>
+            <p class="hero-subtitle">Персональный символ для тех, кто идёт к большему. Создаётся на основе ваших данных за 3-4 минуты.</p>
+            <div class="hero-buttons">
+                <a href="https://t.me/yourElyor_bot" class="btn btn-primary btn-large">Создать свой Элиор</a>
+                <a href="https://t.me/yourelyor" class="btn btn-secondary btn-large">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="what-is">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Что такое Элиор</span>
+                <h2 class="section-title">Символ вашей внутренней силы</h2>
+                <p class="section-subtitle">Уникальный визуальный якорь, который помогает фокусироваться на главном в моменты выбора</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">✦</div>
+                    <h3>Генерируется индивидуально</h3>
+                    <p>На основе вашего имени, даты рождения и личных целей. Каждый символ уникален — второго такого не существует.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">◎</div>
+                    <h3>Работает как фокус внимания</h3>
+                    <p>Напоминает о главном в моменты сложных решений. Визуальный якорь, который возвращает к вашему намерению.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Усиливает намерение</h3>
+                    <p>Помогает действовать из состояния силы, а не нужды. Инструмент для тех, кто уже в движении.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Как это работает</span>
+                <h2 class="section-title">Три шага к вашему символу</h2>
+            </div>
+            <div class="steps">
+                <div class="step animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <h3>Ответьте на вопросы</h3>
+                    <p>О ваших ассоциациях, ощущениях и намерениях. Это занимает 3-4 минуты.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">2</div>
+                    <h3>Получите символ</h3>
+                    <p>Уникальное изображение с расшифровкой значения и нумерологическим разбором.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">3</div>
+                    <h3>Используйте каждый день</h3>
+                    <p>Как обои телефона, заставку или распечатайте на рабочее место.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Что вы получаете</span>
+                <h2 class="section-title">Выберите свой путь</h2>
+                <p class="section-subtitle">От первого знакомства до полной системы трансформации</p>
+            </div>
+            <div class="packages-intro animate-on-scroll">
+                <p>Стоимость рассчитывается индивидуально на основе ваших данных</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card animate-on-scroll">
+                    <div class="package-name">Бесплатно</div>
+                    <div class="package-title">Знакомство</div>
+                    <p class="package-desc">Первый шаг к пониманию своей силы</p>
+                    <ul class="package-features">
+                        <li>Персональный символ</li>
+                        <li>Нумерологический разбор</li>
+                        <li>Краткая расшифровка сути</li>
+                        <li>Мантра фокусировки</li>
+                        <li>Доступ в Telegram-канал</li>
+                    </ul>
+                    <a href="https://t.me/yourElyor_bot" class="btn btn-secondary">Попробовать</a>
+                </div>
+                <div class="package-card animate-on-scroll">
+                    <div class="package-name">Искра</div>
+                    <div class="package-title">Начало пути</div>
+                    <p class="package-desc">Полный пакет для одного направления жизни</p>
+                    <ul class="package-features">
+                        <li>Всё из бесплатного</li>
+                        <li>1 направление (финансы, отношения, карьера...)</li>
+                        <li>Развёрнутая расшифровка</li>
+                        <li>Ритуал активации символа</li>
+                        <li>PDF-отчёт</li>
+                        <li>Доступ в закрытую группу</li>
+                    </ul>
+                    <a href="https://t.me/yourElyor_bot" class="btn btn-secondary">Выбрать</a>
+                </div>
+                <div class="package-card featured animate-on-scroll">
+                    <div class="package-name">Пламя</div>
+                    <div class="package-title">Трансформация</div>
+                    <p class="package-desc">Глубокая работа с тремя сферами жизни</p>
+                    <ul class="package-features">
+                        <li>Всё из «Искры»</li>
+                        <li>3 направления на выбор</li>
+                        <li>Аудио-медитация</li>
+                        <li>Благоприятные и блокирующие числа</li>
+                        <li>Доступ к ИИ-консультанту</li>
+                    </ul>
+                    <a href="https://t.me/yourElyor_bot" class="btn btn-primary">Выбрать</a>
+                </div>
+                <div class="package-card animate-on-scroll">
+                    <div class="package-name">Сияние</div>
+                    <div class="package-title">Мастерство</div>
+                    <p class="package-desc">Полная система работы со всеми сферами</p>
+                    <ul class="package-features">
+                        <li>Всё из «Пламени»</li>
+                        <li>Все 6 направлений</li>
+                        <li>Расширенный нумерологический анализ</li>
+                        <li>Персональный календарь</li>
+                        <li>Приоритетный доступ к ИИ-консультанту</li>
+                    </ul>
+                    <a href="https://t.me/yourElyor_bot" class="btn btn-secondary">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Галерея</span>
+                <h2 class="section-title">Каждый символ уникален</h2>
+                <p class="section-subtitle">Примеры созданных Элиоров (данные обезличены)</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-1.webp" alt="Символ Элиор" loading="lazy"></div>
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-2.webp" alt="Символ Элиор" loading="lazy"></div>
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-3.webp" alt="Символ Элиор" loading="lazy"></div>
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-4.webp" alt="Символ Элиор" loading="lazy"></div>
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-5.webp" alt="Символ Элиор" loading="lazy"></div>
+                <div class="gallery-item animate-on-scroll"><img src="img/symbol-6.webp" alt="Символ Элиор" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="for-who">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Для кого</span>
+                <h2 class="section-title">Элиор создан для тех, кто...</h2>
+            </div>
+            <div class="for-who-content">
+                <ul class="for-who-list">
+                    <li class="animate-on-scroll">
+                        <div class="for-who-icon">🎯</div>
+                        <div class="for-who-text">
+                            <h4>Уже добился результатов</h4>
+                            <p>Но чувствует, что может больше. Ищет инструменты для следующего уровня.</p>
+                        </div>
+                    </li>
+                    <li class="animate-on-scroll">
+                        <div class="for-who-icon">⚡</div>
+                        <div class="for-who-text">
+                            <h4>Принимает важные решения</h4>
+                            <p>Хочет действовать из состояния силы и ясности, а не сомнений.</p>
+                        </div>
+                    </li>
+                    <li class="animate-on-scroll">
+                        <div class="for-who-icon">✦</div>
+                        <div class="for-who-text">
+                            <h4>Открыт к нестандартным инструментам</h4>
+                            <p>Понимает, что рациональные методы — не единственный путь к результату.</p>
+                        </div>
+                    </li>
+                    <li class="animate-on-scroll">
+                        <div class="for-who-icon">◆</div>
+                        <div class="for-who-text">
+                            <h4>Ценит персональный подход</h4>
+                            <p>Устал от массовых решений. Хочет что-то созданное только для себя.</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="for-who-visual animate-on-scroll">
+                    <img src="img/symbol-hero.webp" alt="Символ Элиор">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Отзывы</span>
+                <h2 class="section-title">Что говорят о своём опыте</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-quote">«Скептически относился к подобным вещам, но решил попробовать. Символ стоит на заставке уже три месяца. Не могу сказать, что это магия — скорее, визуальное напоминание о том, куда я иду. В моменты сложных решений реально помогает сфокусироваться.»</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">А</div>
+                        <div class="testimonial-info"><h4>Андрей К.</h4><p>Основатель IT-компании</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-quote">«Заказала Элиор перед важными переговорами. Красивый, необычный — сразу поставила на телефон. Переговоры прошли отлично, но главное — изменилось внутреннее состояние. Как будто появилась дополнительная точка опоры.»</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">М</div>
+                        <div class="testimonial-info"><h4>Марина С.</h4><p>Коммерческий директор</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-quote">«Интересный инструмент. Использую как элемент личного брендинга — напечатал на визитках. Люди спрашивают, завязывается разговор. Неожиданный бонус к основной функции.»</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">Д</div>
+                        <div class="testimonial-info"><h4>Дмитрий В.</h4><p>Инвестор</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-quote">«Подруга посоветовала, решила попробовать. Удивило качество исполнения — символ действительно красивый и уникальный. Расшифровка попала в точку, хотя указывала минимум информации.»</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">Е</div>
+                        <div class="testimonial-info"><h4>Елена Р.</h4><p>Руководитель маркетинга</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label">Вопросы</span>
+                <h2 class="section-title">Частые вопросы</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">Это эзотерика?</button>
+                    <div class="faq-answer"><p>Элиор — это инструмент фокусировки внимания. Вы можете воспринимать его как психологическую технику, как символический ритуал или как что-то большее — зависит от вашего мировоззрения. Результат работает в любом случае.</p></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">Как символ может на что-то влиять?</button>
+                    <div class="faq-answer"><p>Символ — это визуальный якорь для вашего намерения. Как логотип компании напоминает о её миссии, так Элиор напоминает о вашей цели в моменты выбора. Это работает через фокусировку внимания, а не через магию.</p></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">Как использовать символ?</button>
+                    <div class="faq-answer"><p>Поставьте на заставку телефона, распечатайте на рабочий стол, закажите физический носитель. Главное — чтобы он был в поле зрения в важные моменты. К символу прилагается инструкция по активации и использованию.</p></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">Это подойдёт скептикам?</button>
+                    <div class="faq-answer"><p>Да. Элиор работает как инструмент фокусировки независимо от веры в него. Как медитация помогает даже тем, кто не верит в энергии — просто через физиологию внимания. Многие наши клиенты начинали со скептицизма.</p></div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">Можно ли получить новый символ?</button>
+                    <div class="faq-answer"><p>Бесплатный символ можно получить один раз. Платные пакеты можно приобретать по мере необходимости — для разных направлений жизни или при смене целей. Символ отражает текущий запрос, поэтому рекомендуем обновлять его не чаще раза в полгода.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content animate-on-scroll">
+                <h2>Готовы усилить то, что работает?</h2>
+                <p>Создание символа занимает 3-4 минуты</p>
+                <div class="hero-buttons">
+                    <a href="https://t.me/yourElyor_bot" class="btn btn-primary btn-large">Создать свой Элиор</a>
+                    <a href="https://t.me/yourelyor" class="btn btn-secondary btn-large">Подписаться на канал</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://t.me/yourElyor_bot">Telegram-бот</a>
+                <a href="https://t.me/yourelyor">Telegram-канал</a>
+                <a href="/privacy-policy/">Политика конфиденциальности</a>
+            </div>
+            <p class="footer-copy">© 2026 ЭЛИОР. Персональные символы силы.</p>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
